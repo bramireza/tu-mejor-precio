@@ -1,0 +1,9 @@
+node_modules
+app/node_modules
+/public
+.wrangler
+.impeccable
+.dev.vars
+.env
+*.log
+.DS_Store
